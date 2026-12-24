@@ -1,6 +1,6 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowLeft, ArrowUpRight, Check, Code2, ExternalLink } from 'lucide-react'
+import { ProjectCarousel } from '@/components/project-carousel'
 import type { Project } from '@/data/projects'
 
 export function ProjectDetails({ project }: { project: Project }) {
@@ -38,15 +38,14 @@ export function ProjectDetails({ project }: { project: Project }) {
             )}
           </div>
 
-          <div className={`detail-visual detail-visual-${project.visual}`}>
-            <Image
-              src={project.imageUrl}
-              alt={project.imageAlt}
-              fill
-              sizes="(max-width: 650px) calc(100vw - 38px), 1000px"
-              className="detail-screenshot"
-            />
-          </div>
+          <ProjectCarousel
+            images={
+              project.gallery && project.gallery.length > 0
+                ? project.gallery
+                : [{ src: project.imageUrl, alt: project.imageAlt }]
+            }
+            visual={project.visual}
+          />
         </div>
       </section>
 

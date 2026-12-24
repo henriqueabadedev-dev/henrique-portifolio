@@ -2,6 +2,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowDownRight,
@@ -160,12 +161,30 @@ export function ProjectCard({
   index: number;
 }) {
   const reduceMotion = useReducedMotion();
+  const router = useRouter();
+
+  function handleCardClick(e: React.MouseEvent<HTMLElement>) {
+    if ((e.target as HTMLElement).closest("a, button")) return;
+    router.push(`/projetos/${project.slug}`);
+  }
+
+  function handleCardKeyDown(e: React.KeyboardEvent<HTMLElement>) {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    if ((e.target as HTMLElement).closest("a, button")) return;
+    e.preventDefault();
+    router.push(`/projetos/${project.slug}`);
+  }
 
   return (
     <motion.article
       className={`project-card ${
         project.featured ? "project-featured" : ""
       }`}
+      onClick={handleCardClick}
+      onKeyDown={handleCardKeyDown}
+      role="link"
+      tabIndex={0}
+      aria-label={`Abrir detalhes de ${project.title}`}
       initial={reduceMotion ? false : { opacity: 0, y: 22 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}

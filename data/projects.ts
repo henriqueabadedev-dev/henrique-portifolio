@@ -14,6 +14,7 @@ export type Project = {
   status?: string;
   worksNote?: string;
   visual: "retail" | "health" | "finance";
+  gallery?: { src: string; alt: string; caption?: string }[];
   details: {
     problem: string;
     solution: string;
@@ -42,6 +43,18 @@ export const projects: Project[] = [
     visual: "retail",
     imageUrl: "/1760222520300-_1_ (2).png",
     imageAlt: "Dashboard do sistema de controle de estoque",
+    gallery: [
+      {
+        src: "/1760222520300-_1_ (2).png",
+        alt: "Dashboard de lucro e estoque em ECharts do sistema ERP/PDV",
+        caption: "Dashboard operacional — vendas, lucro e alertas de estoque",
+      },
+      {
+        src: "/estoque-landing.png",
+        alt: "Tela inicial do sistema Flux Stock em produção",
+        caption: "Página inicial da aplicação publicada (Flux Stock)",
+      },
+    ],
     code: "https://github.com/henriqueabadedev-dev/backend-projeto-estoque",
     live: "https://frontend-projeto-estoque.vercel.app",
     details: {
@@ -78,6 +91,18 @@ export const projects: Project[] = [
     visual: "finance",
     imageUrl: "/Design sem nome (5).png",
     imageAlt: "Interface do RK control, sistema de gestão financeira com IA",
+    gallery: [
+      {
+        src: "/Design sem nome (5).png",
+        alt: "Visão geral e assistente financeiro com IA do RK control",
+        caption: "Visão geral financeira e consultas em linguagem natural",
+      },
+      {
+        src: "/rk-control-login.png",
+        alt: "Tela de acesso do RK control em produção",
+        caption: "Tela de autenticação em produção (rk-control-1.vercel.app)",
+      },
+    ],
     code: "https://github.com/henriqueabadedev-dev/rk-control-1",
     live: "https://rk-control-1.vercel.app",
     details: {
@@ -110,6 +135,18 @@ export const projects: Project[] = [
     visual: "health",
     imageUrl: "/booking-system-preview.jpg",
     imageAlt: "Interface do sistema de agendamento com portal do cliente e painel admin",
+    gallery: [
+      {
+        src: "/booking-system-preview.jpg",
+        alt: "Portal do cliente do sistema de agendamento",
+        caption: "Portal do cliente — escolha de serviços e horários",
+      },
+      {
+        src: "/booking-service.jpg",
+        alt: "Seção de serviços e atendimento do sistema de agendamento",
+        caption: "Catálogo de serviços e fluxo de confirmação",
+      },
+    ],
     code: "https://github.com/henriqueabadedev-dev/booking-system",
     live: "",
     details: {
@@ -142,6 +179,28 @@ export const projects: Project[] = [
     visual: "retail",
     imageUrl: "/whatsapp-catalog-preview.jpg",
     imageAlt: "Vitrine do catálogo online de moda com pedido via WhatsApp",
+    gallery: [
+      {
+        src: "/whatsapp-catalog-preview.jpg",
+        alt: "Hero da vitrine de moda do Catálogo Online + WhatsApp",
+        caption: "Vitrine principal e destaque da coleção",
+      },
+      {
+        src: "/whatsapp-editorial.jpg",
+        alt: "Seção editorial do Catálogo Online + WhatsApp",
+        caption: "Apresentação editorial de peças",
+      },
+      {
+        src: "/whatsapp-blazer.jpg",
+        alt: "Produto em destaque — Blazer de alfaiataria",
+        caption: "Detalhes de produto e seleção para a sacola",
+      },
+      {
+        src: "/whatsapp-vestido.jpg",
+        alt: "Produto em destaque — Vestido de linho",
+        caption: "Grade de catálogo responsiva",
+      },
+    ],
     code: "https://github.com/henriqueabadedev-dev/whatsapp-catalog",
     live: "",
     details: {
@@ -173,6 +232,28 @@ export const projects: Project[] = [
     visual: "finance",
     imageUrl: "/studio-portfolio-preview.jpg",
     imageAlt: "Interface do site institucional Studio Portfolio Flagship",
+    gallery: [
+      {
+        src: "/studio-portfolio-preview.jpg",
+        alt: "Hero showreel do Studio Portfolio Flagship",
+        caption: "Hero institucional e showreel",
+      },
+      {
+        src: "/studio-case-aura.jpg",
+        alt: "Estudo de caso Aura no Studio Portfolio",
+        caption: "Case Aura — trabalhos selecionados",
+      },
+      {
+        src: "/studio-case-kora.jpg",
+        alt: "Estudo de caso Kora no Studio Portfolio",
+        caption: "Case Kora — estudo de caso em drawer",
+      },
+      {
+        src: "/studio-case-nexo.jpg",
+        alt: "Estudo de caso Nexo no Studio Portfolio",
+        caption: "Case Nexo — arquitetura e entrega digital",
+      },
+    ],
     code: "https://github.com/henriqueabadedev-dev/studio-portfolio",
     live: "",
     details: {
