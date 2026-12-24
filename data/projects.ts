@@ -89,18 +89,13 @@ export const projects: Project[] = [
       "IA",
     ],
     visual: "finance",
-    imageUrl: "/Design sem nome (5).png",
-    imageAlt: "Interface do RK control, sistema de gestão financeira com IA",
+    imageUrl: "/rk-control-login.png",
+    imageAlt: "Interface atualizada do RK control em produção",
     gallery: [
       {
-        src: "/Design sem nome (5).png",
-        alt: "Visão geral e assistente financeiro com IA do RK control",
-        caption: "Visão geral financeira e consultas em linguagem natural",
-      },
-      {
         src: "/rk-control-login.png",
-        alt: "Tela de acesso do RK control em produção",
-        caption: "Tela de autenticação em produção (rk-control-1.vercel.app)",
+        alt: "Tela inicial do RK control em produção (rk-control-1.vercel.app)",
+        caption: "Interface atualizada em produção (rk-control-1.vercel.app)",
       },
     ],
     code: "https://github.com/henriqueabadedev-dev/rk-control-1",
