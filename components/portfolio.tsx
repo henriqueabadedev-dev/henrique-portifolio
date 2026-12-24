@@ -50,10 +50,6 @@ export function Portfolio() {
 
   function submitContact(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (CONTACT_EMAIL === "[email]") {
-      setFormStatus("O e-mail de destino ainda não foi configurado.");
-      return;
-    }
     const form = new FormData(event.currentTarget);
     const subject = encodeURIComponent(
       `Contato pelo portfólio — ${form.get("nome")}`,
@@ -447,16 +443,10 @@ export function Portfolio() {
                   desenvolvimento de produto. Me conte o que você está
                   construindo.
                 </p>
-                {CONTACT_EMAIL === "[email]" ? (
-                  <span className="contact-email">
-                    <Mail size={17} /> {CONTACT_EMAIL}
-                  </span>
-                ) : (
-                  <a className="contact-email" href={`mailto:${CONTACT_EMAIL}`}>
-                    <Mail size={17} /> {CONTACT_EMAIL}{" "}
-                    <ArrowUpRight size={15} />
-                  </a>
-                )}
+                <a className="contact-email" href={`mailto:${CONTACT_EMAIL}`}>
+                  <Mail size={17} /> {CONTACT_EMAIL}{" "}
+                  <ArrowUpRight size={15} />
+                </a>
                 <div className="contact-social">
                   <a
                     href="https://github.com/rickdev8"
