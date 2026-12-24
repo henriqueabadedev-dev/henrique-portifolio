@@ -31,9 +31,11 @@ export function ProjectDetails({ project }: { project: Project }) {
             <a href={project.code} target="_blank" rel="noreferrer">
               <Code2 size={15} /> Ver código <ArrowUpRight size={13} />
             </a>
-            <a href={project.live} target="_blank" rel="noreferrer">
-              <ExternalLink size={14} /> Ver online <ArrowUpRight size={13} />
-            </a>
+            {project.live.startsWith("http") && (
+              <a href={project.live} target="_blank" rel="noreferrer">
+                <ExternalLink size={14} /> Ver online <ArrowUpRight size={13} />
+              </a>
+            )}
           </div>
 
           <div className={`detail-visual detail-visual-${project.visual}`}>

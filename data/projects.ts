@@ -58,43 +58,6 @@ export const projects: Project[] = [
   },
   {
     number: "02",
-    slug: "saudedela",
-    title: "SaúdeDela",
-    kind: "Feira de ciências · IFBA",
-    description:
-      "Plataforma sobre saúde da mulher criada para a feira de ciências “Ciência Delas”. Reúne acompanhamento de ciclo e sintomas, dashboard com dados abertos e um chatbot educativo com RAG.",
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "RAG",
-      "LLMs",
-      "Dados abertos",
-    ],
-    visual: "health",
-    imageUrl: "/WhatsApp Image 2026-11-16 at 15.25.30.jpeg",
-    imageAlt: "Interface da plataforma SaúdeDela",
-    code: "https://github.com/rickdev8/saudedela-back",
-    live: "https://saudedela.vercel.app",
-    details: {
-      problem:
-        "Criar, para a feira de ciências do IFBA, uma experiência acessível sobre saúde da mulher, conectando informação educativa e dados públicos.",
-      solution:
-        "A plataforma permite registrar ciclo e sintomas, identifica padrões a partir do histórico (com um insight que se atualiza a cada novo registro), apresenta um dashboard estatístico e responde dúvidas por um chatbot educativo com RAG. A base estatística usa apenas fontes públicas, e a identidade visual própria trabalha com tons de rosa e vinho.",
-      learnings: [
-        "Aplicar tecnologia a um tema de impacto social, com cuidado na forma de apresentar as informações.",
-        "Usar RAG para que o chatbot responda com base em fontes de referência.",
-        "Transformar dados abertos de saúde em uma experiência fácil de entender.",
-      ],
-      sources: [
-        "DATASUS",
-        "PNS / IBGE",
-        "OMS",
-        "Febrasgo",
-      ],
-    },
-  },
-  {
-    number: "03",
     slug: "rk-control",
     title: "RK control",
     kind: "Produto próprio · Full Stack & IA",
@@ -126,6 +89,101 @@ export const projects: Project[] = [
         "Garantir integridade monetária com NUMERIC(14,2) e bloqueio pessimista em operações concorrentes.",
         "Implementar autenticação segura com accessToken em memória, refresh token rotation e proteção contra força bruta.",
         "Aplicar IA sobre cálculos reais do banco de dados, com cache por hash, busca semântica e failover entre chaves.",
+      ],
+    },
+  },
+  {
+    number: "03",
+    slug: "booking-system",
+    title: "Sistema de Agendamento",
+    kind: "Produto web · Portal & Painel Admin",
+    description:
+      "Sistema full-stack de agendamento com Portal do Cliente, Painel Administrativo em tempo real e API dedicada para reservas, horários e gestão de atendimentos.",
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Motion",
+      "API Routes",
+    ],
+    visual: "health",
+    imageUrl: "/booking-system-preview.jpg",
+    imageAlt: "Interface do sistema de agendamento com portal do cliente e painel admin",
+    code: "https://github.com/henriqueabadedev-dev/booking-system",
+    live: "",
+    details: {
+      problem:
+        "Negócios baseados em atendimento com hora marcada perdem agendamentos e tempo operacional quando dependem apenas de mensagens manuais para confirmar horários.",
+      solution:
+        "Desenvolvi uma aplicação com rotas de API (/api/bookings), Portal do Cliente para escolha de serviços e horários e Painel Admin (/admin) com atualização em tempo real, além de alternância rápida entre visões de cliente e administrador.",
+      learnings: [
+        "Sincronizar o estado entre o portal público de reservas e o painel administrativo via API.",
+        "Estruturar fluxos claros de seleção de serviço, data e confirmação sem atrito para o usuário.",
+        "Usar animações com Motion para dar feedback imediato nas transições de etapa.",
+      ],
+    },
+  },
+  {
+    number: "04",
+    slug: "whatsapp-catalog",
+    title: "Catálogo Online + WhatsApp",
+    kind: "E-commerce · Vitrine & Sacola Inteligente",
+    description:
+      "Catálogo online de moda com vitrine editorial, destaque de ofertas, detalhes de produto em drawer, sacola inteligente e envio do pedido estruturado direto no WhatsApp.",
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Motion",
+      "WhatsApp",
+    ],
+    visual: "retail",
+    imageUrl: "/whatsapp-catalog-preview.jpg",
+    imageAlt: "Vitrine do catálogo online de moda com pedido via WhatsApp",
+    code: "https://github.com/henriqueabadedev-dev/whatsapp-catalog",
+    live: "",
+    details: {
+      problem:
+        "Lojas de moda que vendem pelo WhatsApp precisam apresentar coleções com visual profissional e receber pedidos organizados, sem obrigar o cliente a passar por um checkout complexo.",
+      solution:
+        "Criei uma vitrine responsiva com hero editorial, grade filtrável de produtos, seção de oferta em destaque, drawer de detalhes por peça e sacola inteligente que calcula o resumo e envia o pedido formatado diretamente para o WhatsApp da loja.",
+      learnings: [
+        "Equilibrar estética editorial com fluxo rápido de compra em dispositivos móveis.",
+        "Modelar sacola persistente com drawers interativos e cálculo imediato de itens.",
+        "Reduzir o atrito entre descoberta do produto e fechamento do pedido via WhatsApp.",
+      ],
+    },
+  },
+  {
+    number: "05",
+    slug: "studio-portfolio",
+    title: "Studio Portfolio Flagship",
+    kind: "Institucional · Agência & Tecnologia",
+    description:
+      "Site institucional flagship para estúdios digitais, agências e empresas de tecnologia, com vitrine de trabalhos selecionados, estudo de caso em drawer e modal de orçamento.",
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Motion",
+    ],
+    visual: "finance",
+    imageUrl: "/studio-portfolio-preview.jpg",
+    imageAlt: "Interface do site institucional Studio Portfolio Flagship",
+    code: "https://github.com/henriqueabadedev-dev/studio-portfolio",
+    live: "",
+    details: {
+      problem:
+        "Estúdios digitais e agências precisam comunicar posicionamento, método e cases de forma marcante, convertendo visitantes em reuniões de projeto.",
+      solution:
+        "Construí uma experiência institucional com hero de impacto, seção de trabalhos selecionados, drawer interativo para estudos de caso, apresentação de disciplinas e método, e modal de solicitação de orçamento.",
+      learnings: [
+        "Organizar narrativa visual e hierarquia tipográfica para páginas institucionais de alto padrão.",
+        "Apresentar estudos de caso em drawers sem tirar o usuário do fluxo principal.",
+        "Estruturar componentes modulares reutilizáveis em Next.js 16 com Motion.",
       ],
     },
   },

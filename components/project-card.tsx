@@ -248,15 +248,17 @@ export function ProjectCard({
               <ArrowUpRight size={12} />
             </a>
 
-            <a
-              href={project.live}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Ver ${project.title} online`}
-            >
-              Online
-              <ArrowUpRight size={12} />
-            </a>
+            {project.live.startsWith("http") && (
+              <a
+                href={project.live}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Ver ${project.title} online`}
+              >
+                Online
+                <ArrowUpRight size={12} />
+              </a>
+            )}
           </div>
         </div>
       </div>
