@@ -7,10 +7,10 @@ const geist = Geist({ subsets: ['latin'], variable: '--font-geist', display: 'sw
 const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono', display: 'swap' })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://rickdev8.vercel.app'),
+  metadataBase: new URL('https://henrique-portifolio-two.vercel.app'),
   title: { default: 'Rick — Desenvolvedor Full Stack', template: '%s | Rick' },
   description: 'Portfólio de Henrique Abade Lemos (Rick), desenvolvedor full stack de Barra do Mendes, Bahia. Projetos reais, experiências e tecnologias.',
-  openGraph: { title: 'Rick — Desenvolvedor Full Stack', description: 'Software útil, do primeiro commit à produção.', url: 'https://rickdev8.vercel.app', siteName: 'Rick — Portfólio', locale: 'pt_BR', type: 'website', images: [{ url: '/rick-portrait.png', width: 1024, height: 1280, alt: 'Retrato de Rick' }] },
+  openGraph: { title: 'Rick — Desenvolvedor Full Stack', description: 'Software útil, do primeiro commit à produção.', url: 'https://henrique-portifolio-two.vercel.app', siteName: 'Rick — Portfólio', locale: 'pt_BR', type: 'website', images: [{ url: '/rick-portrait.png', width: 1024, height: 1280, alt: 'Retrato de Rick' }] },
   twitter: { card: 'summary_large_image', title: 'Rick — Desenvolvedor Full Stack', description: 'Software útil, do primeiro commit à produção.', images: ['/rick-portrait.png'] },
   alternates: { canonical: '/' },
   robots: { index: true, follow: true },

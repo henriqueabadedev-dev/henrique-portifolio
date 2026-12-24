@@ -24,7 +24,7 @@ import { skillGroups } from "@/data/skills";
 import { ProjectCard } from "@/components/project-card";
 
 const sections = ["sobre", "habilidades", "projetos", "trajetoria", "contato"];
-const CONTACT_EMAIL = "[email]";
+const CONTACT_EMAIL = "henriqueabadedev@gmail.com";
 
 export function Portfolio() {
   const [active, setActive] = useState("sobre");
@@ -126,7 +126,7 @@ export function Portfolio() {
               transition={{ duration: 0.55 }}
               className="availability"
             >
-              <i /> ABERTO A OPORTUNIDADES <span>·</span> BARRA DO MENDES, BA
+              <i /> DISPONÍVEL PARA REMOTO (CLT OU PJ) <span>·</span> BARRA DO MENDES, BA
             </motion.div>
             <motion.h1
               initial={reduceMotion ? false : { opacity: 0, y: 22 }}
@@ -231,27 +231,29 @@ export function Portfolio() {
             </div>
             <div className="about-text">
               <p>
-                Tenho 21 anos e trabalho como estagiário de Desenvolvimento de
-                Software na Redtech. Gosto de entender o problema por inteiro e
-                transformar requisitos em produtos que alguém realmente usa.
+                Tenho 21 anos e atuo como estagiário de Desenvolvimento de
+                Software na Redtech, trabalhando com TypeScript, Node.js, React,
+                Next.js e PostgreSQL em produção. Gosto de entender o problema por
+                inteiro e transformar requisitos em software confiável.
               </p>
               <p>
-                Hoje curso Análise e Desenvolvimento de Sistemas no IFBA. Fora
-                do estágio, já desenvolvi e entreguei um sistema de varejo que
-                roda em uma loja real — uma experiência que me ensinou tanto
-                sobre produto quanto sobre código.
+                Curso Análise e Desenvolvimento de Sistemas no IFBA, possuo
+                certificação AWS Certified Cloud Practitioner e experiência com
+                segurança OWASP, testes automatizados, Docker e IA aplicada
+                (LLMs e RAG). Como freelancer, entreguei um sistema comercial
+                (ERP/PDV) que opera há cerca de 1 ano em uma loja física real.
               </p>
               <div className="credential-row">
                 <span>
                   <Code2 size={15} /> Redtech{" "}
-                  <small>Estágio em desenvolvimento</small>
+                  <small>Estágio · 2025 – Atual</small>
                 </span>
                 <span>
                   <Code2 size={15} /> IFBA{" "}
-                  <small>ADS · conclusão em 07/2028</small>
+                  <small>ADS · Mar/2024 – Jul/2028</small>
                 </span>
                 <span>
-                  <Check size={15} /> AWS <small>Cloud Practitioner</small>
+                  <Check size={15} /> AWS <small>Cloud Practitioner (2025)</small>
                 </span>
               </div>
             </div>
@@ -356,23 +358,40 @@ export function Portfolio() {
             </div>
             <div className="timeline">
               <article>
-                <span className="timeline-year">ATUAL</span>
+                <span className="timeline-year">2025 – ATUAL</span>
                 <i />
                 <div>
-                  <h3>Estagiário de Desenvolvimento</h3>
+                  <h3>Estagiário de Desenvolvimento de Software</h3>
                   <p>
                     Redtech <span>· Barra do Mendes, BA</span>
                   </p>
                   <small>
-                    Participação no desenvolvimento e evolução de software.
+                    Desenvolvimento de funcionalidades em produção com Node.js,
+                    TypeScript e React, APIs RESTful, autenticação, regras de
+                    negócio, integração com bancos de dados e code review com Git.
                   </small>
                 </div>
               </article>
               <article>
-                <span className="timeline-year">EM CURSO</span>
+                <span className="timeline-year">AGO/2025 – ATUAL</span>
                 <i />
                 <div>
-                  <h3>Análise e Desenvolvimento de Sistemas</h3>
+                  <h3>Desenvolvedor Full Stack (Freelancer)</h3>
+                  <p>
+                    Sistema de Gestão Comercial (ERP/PDV) <span>· Produção</span>
+                  </p>
+                  <small>
+                    Entrega ponta a ponta de sistema em operação há cerca de 1 ano
+                    em loja física real (vendas, estoque, Pix, código de barras e
+                    dashboards).
+                  </small>
+                </div>
+              </article>
+              <article>
+                <span className="timeline-year">2024 – 2028</span>
+                <i />
+                <div>
+                  <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
                   <p>
                     IFBA <span>· Previsão: jul/2028</span>
                   </p>
@@ -383,13 +402,25 @@ export function Portfolio() {
                 </div>
               </article>
               <article>
-                <span className="timeline-year">CERTIFICAÇÃO</span>
+                <span className="timeline-year">2025</span>
                 <i />
                 <div>
                   <h3>AWS Certified Cloud Practitioner</h3>
                   <p>Amazon Web Services</p>
                   <small>
                     Fundamentos de cloud, serviços e infraestrutura AWS.
+                  </small>
+                </div>
+              </article>
+              <article>
+                <span className="timeline-year">FORMAÇÃO</span>
+                <i />
+                <div>
+                  <h3>Formação Complementar Full Stack</h3>
+                  <p>Alura</p>
+                  <small>
+                    Node.js, React, TypeScript, Next.js, SQL/PostgreSQL e APIs
+                    REST.
                   </small>
                 </div>
               </article>

@@ -26,15 +26,15 @@ export const projects: Project[] = [
   {
     number: "01",
     slug: "sistema-de-estoque",
-    title: "Sistema de Estoque",
-    kind: "Freelance · Em produção há 1 ano",
+    title: "Sistema de Gestão Comercial (ERP/PDV)",
+    kind: "Freelance · Em produção há ~1 ano (Ago/2025 – Atual)",
     description:
-      "Sistema de gestão desenvolvido como freelance para uma loja física, em uso há 1 ano e evoluído continuamente com o cliente. Controla vendas, estoque, produtos, usuários e fornecedores, com dashboards de lucro (ECharts) e leitura de código de barras.",
+      "Sistema comercial desenvolvido ponta a ponta para uma loja física real, em operação há cerca de 1 ano. Controla vendas, estoque, produtos, usuários e fornecedores, com QR Code Pix, leitura de código de barras e dashboards em ECharts.",
     stack: [
       "Fastify",
       "Prisma",
       "PostgreSQL",
-      "JWT",
+      "JWT & RBAC",
       "ECharts",
       "Docker",
     ],
@@ -46,9 +46,9 @@ export const projects: Project[] = [
     live: "https://frontend-projeto-estoque.vercel.app",
     details: {
       problem:
-        "Uma loja física precisava controlar estoque, vendas e lucro em um único sistema, adequado à rotina do negócio.",
+        "Uma loja física precisava substituir o controle manual em papel e centralizar estoque, vendas e lucro em um único sistema, adequado à rotina do negócio.",
       solution:
-        "Desenvolvi uma aplicação completa: back-end em Fastify, Prisma e PostgreSQL com autenticação JWT, dashboards de lucro e histórico de vendas com ECharts, geração e leitura de código de barras, cadastro de produtos, usuários e fornecedores e consulta de endereços pela API ViaCEP. Tudo roda em containers Docker numa VPS Hostinger e é usado pela loja há 1 ano.",
+        "Desenvolvi uma aplicação completa ponta a ponta: back-end em Node.js, Fastify, Prisma ORM e PostgreSQL com autenticação JWT e controle de permissões (RBAC), integração de QR Code para Pix, leitura de código de barras nas vendas e consulta pela API ViaCEP. No front-end em React, criei dashboards em ECharts (lucro, fluxo de caixa, curva de produtos, maiores clientes e alertas de estoque). Tudo roda em containers Docker numa VPS Hostinger há cerca de 1 ano.",
       learnings: [
         "Entender o fluxo de trabalho do cliente antes de definir a solução.",
         "Levar uma aplicação do desenvolvimento até a operação real: deploy com Docker e manutenção em produção.",
@@ -95,34 +95,37 @@ export const projects: Project[] = [
   },
   {
     number: "03",
-    slug: "sistema-financeiro-com-ia",
-    title: "Sistema Financeiro com IA",
-    kind: "Produto próprio · Em construção",
+    slug: "rk-control",
+    title: "RK control",
+    kind: "Produto próprio · Full Stack & IA",
     description:
-      "Sistema financeiro para pequenas e médias empresas, construído do zero com uma arquitetura mais limpa. A IA categoriza transações automaticamente e responde perguntas em linguagem natural sobre os dados financeiros.",
+      "Plataforma de gestão financeira pessoal com dashboard em tempo real, entrada inteligente por texto ou comprovante, orçamentos, metas e assistente financeiro com IA para consultas em linguagem natural.",
     stack: [
-      "Next.js",
+      "Next.js 16",
+      "React 19",
       "TypeScript",
-      "Node.js",
-      "IA",
+      "Express 5",
+      "Prisma",
       "PostgreSQL",
+      "Redis",
+      "Vitest",
+      "Docker",
+      "IA",
     ],
     visual: "finance",
     imageUrl: "/Design sem nome (5).png",
-    imageAlt: "Interface do sistema financeiro com inteligência artificial",
-    status: "Em construção",
-    code: "https://github.com/rickdev8/fin-control-api",
-    live: "At development",
-    worksNote: "[preencher]",
+    imageAlt: "Interface do RK control, sistema de gestão financeira com IA",
+    code: "https://github.com/henriqueabadedev-dev/rk-control-1",
+    live: "https://rk-control-1.vercel.app",
     details: {
       problem:
-        "Pequenas e médias empresas costumam perder tempo categorizando lançamentos e consultando os próprios dados financeiros.",
+        "Controlar finanças pessoais exige registrar gastos rapidamente, acompanhar limites por categoria e entender para onde o dinheiro está indo sem depender de planilhas manuais.",
       solution:
-        "O produto está sendo construído do zero, com uma arquitetura organizada desde o início. A proposta inclui categorização automática de transações por IA e consultas em linguagem natural, para o dono do negócio perguntar sobre suas finanças sem navegar por relatórios.",
+        "Construí o RK control de ponta a ponta: front-end em Next.js 16, React 19, TypeScript e Recharts com tema claro/escuro e proxy same-origin, integrado a uma API REST em Express 5, Prisma, PostgreSQL (Supabase) e Redis. O sistema conta com dashboard e índice de saúde financeira, transações com paginação server-side e exportação CSV, entrada inteligente por texto ou foto de comprovante, orçamentos, metas, insights de IA com busca semântica e autenticação com JWT, rotação de refresh tokens em cookie HttpOnly e Argon2id.",
       learnings: [
-        "Aplicar o que aprendi em projetos anteriores, começando com uma arquitetura organizada desde o primeiro commit.",
-        "Usar IA para resolver problemas concretos (categorizar transações e responder perguntas sobre os dados), e não como enfeite.",
-        "Definir e priorizar o escopo de um produto enquanto ele é construído.",
+        "Garantir integridade monetária com NUMERIC(14,2) e bloqueio pessimista em operações concorrentes.",
+        "Implementar autenticação segura com accessToken em memória, refresh token rotation e proteção contra força bruta.",
+        "Aplicar IA sobre cálculos reais do banco de dados, com cache por hash, busca semântica e failover entre chaves.",
       ],
     },
   },
